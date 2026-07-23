@@ -148,3 +148,138 @@ body {
     color: #6b7280;
     margin: 0;
 }
+
+
+.pricing-section {
+  padding: 5rem 2rem;
+  max-width: 75rem;
+  margin: 0 auto;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #ffffff;
+}
+
+.pricing-header {
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+
+.pricing-header h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 0.75rem;
+}
+
+.pricing-header p {
+  color: #64748b;
+  font-size: 1.1rem;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.pricing-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  padding: 2.5rem 2rem;
+  background-color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+}
+
+.plan-name {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #64748b;
+  margin-bottom: 0.5rem;
+}
+
+.price {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1;
+}
+
+.per-text {
+  font-size: 0.875rem;
+  color: #64748b;
+  margin-top: 0.5rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.features-list {
+  list-style-type: disc;
+  padding-left: 1.25rem;
+  margin-bottom: 2.5rem;
+  flex-grow: 1;
+}
+
+.features-list li {
+  color: #334155;
+  font-size: 0.95rem;
+  margin-bottom: 0.85rem;
+  line-height: 1.4;
+}
+
+.pro-card {
+  background-color: #0b1321;
+  color: #ffffff;
+  border: none;
+}
+
+.pro-card .plan-name {
+  color: #60a5fa;
+}
+
+.pro-card .price {
+  color: #ffffff;
+}
+
+.pro-card .per-text {
+  color: #94a3b8;
+  border-bottom: 1px solid #1e293b;
+}
+
+.pro-card .features-list li {
+  color: #cbd5e1;
+}
+
+.btn {
+  width: 100%;
+  padding: 0.85rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: center;
+}
+
+.btn-outlined {
+  background-color: transparent;
+  border: 1px solid #2563eb;
+  color: #2563eb;
+}
+
+.btn-outlined.dark-border {
+  border-color: #334155;
+  color: #0f172a;
+}
+
+.btn-solid {
+  background-color: #2563eb;
+  border: none;
+  color: #ffffff;
+}
+
+.btn-solid:hover {
+  background-color: #1d4ed8;
+}
