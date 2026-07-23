@@ -92,3 +92,59 @@ body {
 .hero-btn:hover {
     background-color: #1d4ed8;
 }
+
+
+.speakers-sec{
+    background-color: #ffffff;
+    padding: 5rem 2rem;
+    max-width: 75rem;
+    margin: 0 auto;
+}
+.sec-title{
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 3rem;
+}
+.speakers-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    padding: 2rem;
+}
+.speaker-card{
+    border: 1px solid #eaecf0;
+    border-radius: 1rem;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+.card-img img{
+    width: 100%;
+    height: 16rem;
+    object-fit: cover;
+    display: block;
+}
+.card-info{
+    padding: 1.25rem 1.5rem;
+}
+.category{
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #2563eb;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    display: block;
+    margin-bottom: 0.35rem;
+}
+.card-info h3{
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 0.25rem;
+}
+.card-info p{
+    font-size: 0.875rem;
+    color: #6b7280;
+    margin: 0;
+}
